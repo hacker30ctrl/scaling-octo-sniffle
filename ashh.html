@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+  <title>All Rounder - Capstone Project</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+  <header>
+    <h1>All Rounder 🛒</h1>
+    <p>Cross-Browser & Mobile Responsive</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <select id="filter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="home">Home</option>
+      </select>
+      <select id="sort">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low → High</option>
+        <option value="high">Price: High → Low</option>
+      </select>
+    </div>
+    <div class="products" id="productList"></div>
+    <section id="cart">
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p><strong>Total:</strong> $<span id="cartTotal">0</span></p>
+    </section>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
